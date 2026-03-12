@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap');
+
+@theme {
+    /*tipografias*/
+    --font-cinzel: 'Cinzel Decorative', cursive;
+    --font-cormorant: 'Cormorant Garamond', serif;
+    --font-vibes: 'Great Vibes', cursive;
+
+    /* Tus colores victorianos */
+  --color-vic-bg: #ffdfdf;
+  --color-vic-brown: #5d3a2e;
+  --color-vic-gold: #8b5a2b;
+  --color-vic-paper: #fffefc;
+  --color-vic-border: #e8d9c5;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-15px); }
+}
+
+body {
+  background-color: var(--color-vic-bg);
+  background-image: url('/src/assets/rosegold.jpg'); /* Más adelante pondremos esta imagen */
+  background-attachment: fixed;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+}
